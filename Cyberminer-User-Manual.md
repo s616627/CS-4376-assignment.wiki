@@ -21,7 +21,7 @@ These will be present in the current model of our search engine:
 
 2. **Browse Results**  
    Each page shows:  
-   - **Title** (clickable link)  
+   - **Title**   
    - **URL**
    - **Description**
 
