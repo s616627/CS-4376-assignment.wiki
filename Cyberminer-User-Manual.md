@@ -10,7 +10,7 @@ These will be present in the current model of our search engine:
 | Element           | Description                                |
 | ----------------- | ------------------------------------------ |
 | Search box        | Type your query here                       |
-| Search button     | Click to execute your search               |
+| Search button     | Click to execute your search(or press enter)               |
 
 ## 4. Usage
 
