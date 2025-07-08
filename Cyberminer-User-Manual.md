@@ -13,5 +13,5 @@ These will be present in the current model of our search engine:
 | Search button     | Click to execute your search               |
 
 ## 4. Usage
-The user can input any desired keywords and the system will parse and begin finding and sorting through a database and print out the results in indexes/pages.
+The user can specify mode of search(and/or/not), provide input any desired keywords, and the system will parse and begin finding and sorting through a database and print out the results in indexes/pages.
 
