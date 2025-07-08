@@ -19,3 +19,8 @@ These will be present in the current model of our search engine:
    - Type one or more keywords or exact phrases (use quotes) in the Search box.  
    - Press **Enter** or click **Search**. Cyberminer will parse your input, query the index, and rank matching documents.
 
+2. **Browse Results**  
+   Each page shows:  
+   - **Title** (clickable link)  
+   - **Description**
+   - **URL**
