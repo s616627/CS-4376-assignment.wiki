@@ -13,5 +13,9 @@ These will be present in the current model of our search engine:
 | Search button     | Click to execute your search               |
 
 ## 4. Usage
-The user can specify mode of search(and/or/not), provide input any desired keywords, and the system will parse and begin finding and sorting through a database and print out the results in indexes/pages.
+
+1. **Enter and Run Search**  
+   - Specify search mode (**AND**, **OR**, **NOT**).  
+   - Type one or more keywords or exact phrases (use quotes) in the Search box.  
+   - Press **Enter** or click **Search**. Cyberminer will parse your input, query the index, and rank matching documents.
 
