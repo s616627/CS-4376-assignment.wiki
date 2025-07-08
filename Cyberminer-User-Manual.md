@@ -22,8 +22,8 @@ These will be present in the current model of our search engine:
 2. **Browse Results**  
    Each page shows:  
    - **Title** (clickable link)  
-   - **Description**
    - **URL**
+   - **Description**
 
 3. **Navigate Results**  
    - Use the pagination controls at the bottom of the results to move to the next or previous page, or jump directly to a specific page number.
